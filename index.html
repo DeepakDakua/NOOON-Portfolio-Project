@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>NOOON - The Luxury Collaborations Platform</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap"
+      rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+   <script src="./script.js" defer></script>
+</head>
+
+<body>
+   <header>
+      <div class="logo" onclick="showSection('home', this)">NOOON</div>
+   </header>
+
+   <nav>
+      <button class="nav-btn" onclick="showSection('home', this)">Home</button>
+      <button class="nav-btn" onclick="showSection('hotel', this)">For Hotels</button>
+      <button class="nav-btn" onclick="showSection('influencer', this)">For Influencers</button>
+      <button class="nav-btn" onclick="showSection('criteria', this)">Selection Criteria</button>
+   </nav>
+
+   <main>
+      <section id="home" class="section">
+         <div class="home-cards">
+            <div class="home-card">
+               <img src="./highvalue.png" alt="Luxury hotel room">
+               <p>Drive real value, not just likes.</p>
+            </div>
+            <div class="home-card">
+               <img src="./lowvalue.png" alt="Influencer enjoying a luxury stay">
+               <p>Curated collaborations, exceptional results.</p>
+            </div>
+         </div>
+      </section>
+
+      <section id="hotel" class="section">
+         <h2>Select Your Perfect Partner</h2>
+         <div class="list">
+            <div class="card">
+               <button class="toggle-btn" onclick="toggleDetails('infA')">Influencer A <span>+</span></button>
+               <div id="infA" class="details">
+                  <h3>Influencer A</h3>
+                  <div class="rating-row"><span>High-Quality Content</span> <span>80% ★★★★☆</span></div>
+                  <div class="rating-row"><span>Real Reach & Engagement</span> <span>75% ★★★★☆</span></div>
+                  <div class="rating-row"><span>Targeted Audience</span> <span>70% ★★★☆☆</span></div>
+                  <div class="rating-row"><span>Professionalism</span> <span>90% ★★★★★</span></div>
+                  <button class="choose-btn" onclick="chooseItem('Influencer A')">Select</button>
+               </div>
+            </div>
+            <div class="card">
+               <button class="toggle-btn" onclick="toggleDetails('infB')">Influencer B <span>+</span></button>
+               <div id="infB" class="details">
+                  <h3>Influencer B</h3>
+                  <div class="rating-row"><span>High-Quality Content</span> <span>65% ★★★☆☆</span></div>
+                  <div class="rating-row"><span>Real Reach & Engagement</span> <span>60% ★★★☆☆</span></div>
+                  <div class="rating-row"><span>Targeted Audience</span> <span>68% ★★★☆☆</span></div>
+                  <div class="rating-row"><span>Professionalism</span> <span>72% ★★★☆☆</span></div>
+                  <button class="choose-btn" onclick="chooseItem('Influencer B')">Select</button>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <section id="influencer" class="section">
+         <h2>Discover Your Next Stay</h2>
+         <div class="list">
+            <div class="card">
+               <button class="toggle-btn" onclick="toggleDetails('hotel1')">Hotel Alpha <span>+</span></button>
+               <div id="hotel1" class="details">
+                  <h3>Hotel Alpha</h3>
+                  <div class="perks-row"><strong>Perks:</strong> Free stay for 3 nights</div>
+                  <div class="perks-row"><strong>Benefits:</strong> Social media promotion, Free meals</div>
+                  <button class="choose-btn" onclick="chooseItem('Hotel Alpha')">Select</button>
+               </div>
+            </div>
+            <div class="card">
+               <button class="toggle-btn" onclick="toggleDetails('hotel2')">Hotel Beta <span>+</span></button>
+               <div id="hotel2" class="details">
+                  <h3>Hotel Beta</h3>
+                  <div class="perks-row"><strong>Perks:</strong> Luxury suite upgrade</div>
+                  <div class="perks-row"><strong>Benefits:</strong> Spa access, Airport pickup</div>
+                  <button class="choose-btn" onclick="chooseItem('Hotel Beta')">Select</button>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <section id="criteria" class="section">
+         <h2>Our Curation Principles</h2>
+         <ul class="criteria-list">
+            <li><strong>Follower Quality:</strong> We assess authenticity and relevance to ensure meaningful impact.
+            </li>
+            <li><strong>Engagement Rate (ER):</strong> Focusing on genuine likes, comments, and shares, not vanity
+               metrics.</li>
+            <li><strong>Comment Authenticity:</strong> Our algorithms filter out spam and bots to identify real
+               connections.</li>
+            <li><strong>Content Quality:</strong> Valuing creativity, aesthetic consistency, and compelling
+               storytelling.</li>
+            <li><strong>Professionalism:</strong> A history of successful and reliable partnerships is paramount.</li>
+            <li><strong>Audience Demographics:</strong> Precise alignment with a hotel’s target market for optimal
+               results.</li>
+         </ul>
+      </section>
+   </main>
+</body>
+
+</html>
